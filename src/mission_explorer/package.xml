@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>mission_explorer</name>
+  <version>0.1.0</version>
+  <description>HW14: exploration node — builds internal map memory from /robot/local_scan and drives movement / contact-trigger decisions.</description>
+
+  <maintainer email="p.veropotvelian@ukr.net">petro-veropotvelian</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake_auto</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>underground_world</depend>
+
+  <test_depend>ament_cmake_gtest</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
