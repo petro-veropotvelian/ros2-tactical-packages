@@ -67,6 +67,12 @@ source install/setup.bash
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The provided simulation-harness files inside
+MIT - see [LICENSE](LICENSE). The provided simulation-harness files inside
 `src/antidrone_turret/` remain the course's material, included here only to
 keep that package buildable and runnable; they are noted above.
+
+## Note on commit history
+
+This repository was migrated from a private repository. The commit dates
+approximate the period of the actual work on the project (June-September 2026,
+as part of the "C++ for Military Tech" course) and are not exact timestamps.
